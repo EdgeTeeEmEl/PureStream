@@ -20,40 +20,33 @@ body {
 .logo a {
     font-size: 40px;
     font-weight: bold;
+    float: left;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: #dbf2ff;
+}
+
+.menu {
+    float: right;
 }
 
 nav {
     width: 100%;
-    height: 80px;
+    margin: auto;
+    display: flex;
+    line-height: 80px;
     position: sticky;
     position: -webkit-sticky;
     top: 0;
-    background: #005f73;
+    background: #0089ba;
     z-index: 1;
     border-bottom: 1px solid black;
 }
 
-nav .wrapper {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    height: 100%;
-}
-
-.logo a {
-    display: block;
-}
-
-.logo img {
-    height: 80px;
-    width: auto;
-    display: block;
-}
-
 nav ul {
-    display: flex;
-    align-items: center;
     list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
 }
 
 nav ul li {
@@ -180,22 +173,26 @@ h3 {
         width: 90%;
     }
 
-    nav {
-        height: auto;
+    .logo a {
+        display: block;
+        width: 100%;
+        text-align: center;
     }
 
-    nav .wrapper {
-        flex-direction: column;
-        padding: 10px 0;
+    nav .menu {
+        width: 100%;
+        margin: 0;
     }
 
-    .logo img {
-        height: 44px;
+    nav .menu ul {
+        text-align: center;
+        margin: auto;
+        line-height: 60px;
     }
 
-    nav ul {
-        justify-content: center;
-        flex-wrap: wrap;
+    nav .menu ul li {
+        display: inline-block;
+        float: none;
     }
 
     section {
